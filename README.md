@@ -1,10 +1,16 @@
 # atlas-034-rustortion
 
-Low-latency Rust guitar/bass amp sim (1–16x OS, NAM/IR)
+**Bass furnace** · Saturate separate frequency bands on bass.
+
+![Atlas 034 Bass furnace CLAP editor with Gain, Tight, Growl and Speaker controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [OpenSauce/rustortion](https://github.com/OpenSauce/rustortion) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Low-latency Rust guitar/bass amp sim (1–16x OS, NAM/IR)
 
 ## Download (Linux & macOS CLAP)
 
